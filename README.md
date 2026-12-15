@@ -1,18 +1,17 @@
 # Hi, I'm Poulami Nandi 👋
 
-### Aspiring Full Stack Developer | AI Integration | JavaScript | Python | UI/UX
+### Full Stack Developer | AI Integration 
 
-I'm an **Aspiring Full Stack Developer** currently building my skills in **Full Stack Development, AI Integration, and modern web technologies**. I enjoy creating responsive websites, user-friendly interfaces, and practical web applications while continuously improving my programming and problem-solving skills.
+I'm an **Full Stack Developer** currently building my skills in **Full Stack Development, AI Integration, and modern web technologies**. I enjoy creating responsive websites, user-friendly interfaces, and practical web applications while continuously improving my programming and problem-solving skills.
 
 I have experience working with **HTML, CSS, JavaScript, Python, SQL, Git, GitHub, UI/UX and Figma**, and I'm currently expanding my knowledge of **Node.js, Express.js, MongoDB, MySQL, AI Integration, and Data Structures & Algorithms** through hands-on learning and projects.
 
 ## 🚀 About Me
 
-- 💻 Aspiring Full Stack Developer
-- 🌐 Learning Full Stack Development
+- 💻 Full Stack Developer
+- 🌐 Pursuing MCA from SPPU
 - 🤖 Exploring AI Integration
 - 🎨 Interested in UI/UX Design and Figma
-- 📊 Exploring Data Analytics
 - 🧠 Learning Data Structures & Algorithms
 - 🔧 Building real-world projects to strengthen my development skills
 - 🚀 Working toward a career in Software Engineering and Full Stack Development
